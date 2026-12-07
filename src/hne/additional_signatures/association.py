@@ -4,6 +4,8 @@ Statistics and plots for the association of FMRP / APM scores with immune count 
 Spots are only used to draw the pictures; every interval and p-value counts patients
 (patient-level bootstrap, patient-level sign-flip permutation of the per-patient Spearman rho).
 """
+import textwrap
+
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
@@ -250,14 +252,15 @@ def per_patient_partial_rho(spots, a: str, b: str, covariates: list[str], min_sp
 
 
 def plot_updown_opposition(spots, composites: dict, apm_scores: dict, path, min_spots: int, n_boot: int, seed: int,
-                           covariates: list[str] = None, score_method: str = None):
+                           covariates: list[str] = None, score_method: str = None, target_name: str = "APM"):
     """Per patient, rho(FMRP up set, APM) against rho(FMRP down set, APM): one panel per composite (column) and
     APM score (row). A real FMRP-APM link puts patients in an opposite-sign quadrant (shaded): bottom right when
     FMRP goes with APM, top left when against it. composites: name -> (up column, down column);
     apm_scores: label -> column. Returns the per-patient rho table and one summary row per panel, where
     "up_minus_down" is rho(up) - rho(down) per patient (positive = FMRP goes with APM).
     With `covariates`, every rho is a partial Spearman rho controlling for them (per_patient_partial_rho).
-    `score_method` (e.g. "module score") is named in the title."""
+    `score_method` (e.g. "module score") is named in the title. `target_name` names what the rows of
+    `apm_scores` are (e.g. "FMR1 expression") in the title; the returned tables keep the column name "apm"."""
     def rho_of(a, b):
         if covariates:
             return per_patient_partial_rho(spots, a, b, covariates, min_spots)
@@ -302,10 +305,14 @@ def plot_updown_opposition(spots, composites: dict, apm_scores: dict, path, min_
             ax.set_title(f"FMRP {name.replace('_', ' ')} vs {apm_label}", color=INK, fontsize=11)
             ax.set_xlabel(f"{rho_name}(FMRP up genes, {apm_label}) per patient", color=INK)
             ax.set_ylabel(f"{rho_name}(FMRP down genes, {apm_label}) per patient", color=INK)
-    head = "FMRP up and down genes against APM" + (f" ({score_method})" if score_method else "") + ", per patient"
-    title = f"{head} (diamond: mean, patient-bootstrap 95% CI)"
+    head = f"FMRP up and down genes against {target_name}" + (f" ({score_method})" if score_method else "") + ", per patient"
     if covariates:
-        title = f"{head}, controlling for {' and '.join(covariates)}\n(diamond: mean, patient-bootstrap 95% CI)"
+        head = f"{head}, controlling for {' and '.join(covariates)}"
+    else:
+        head = f"{head} (diamond: mean, patient-bootstrap 95% CI)"
+    title = textwrap.fill(head, width=int(10 * fig.get_figwidth()))      # about 10 characters per inch at fontsize 12
+    if covariates:
+        title = f"{title}\n(diamond: mean, patient-bootstrap 95% CI)"
     fig.suptitle(title, color=INK, fontsize=12)
     fig.tight_layout()
     fig.savefig(path, dpi=200)
