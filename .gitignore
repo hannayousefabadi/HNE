@@ -32,3 +32,6 @@ nohup.out
 
 # graphify output (regenerated locally, never committed)
 graphify-out/
+
+# clinical form summaries (patient data), local only
+clinical_inspect.txt
