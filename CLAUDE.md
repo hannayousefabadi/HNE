@@ -48,6 +48,7 @@ Each stage reads the previous stage's outputs from disk.
 ## Things that bite
 
 - **Current data**: `tile_signature_matrix/` (92 patients, 3,005 tiles of 1 mm) and `feature_sets/phikon_v2_features/` (2,993 files) come from the full-resolution H&E. `results/phase1_ridge/` is the Phase 1 baseline on them.
+- Gene symbols in the h5ad are older names: `TAZ` is tafazzin, and YAP's partner TAZ is `WWTR1`. Check every symbol of a gene list is the intended gene. YAP scores in `tile_signature_matrix/` and the Phase 1/2 results were made with tafazzin until preprocessing is rerun.
 - Images come from `load_he_slide()` only (`{processed}/{PROCESSED_VERSION}/converted_he/`, filenames in the manifest's `he_map`). `load_cytassist_slide()` and `cytassist_image_prefix` are for the audit; never crop tiles or patches from a CytAssist image.
 - The H&E image and the Space Ranger output must come from the same pipeline version folder. `PROCESSED_VERSION` in `src/hne/core/config.py` is the one place it is set.
 - Fullres coordinates are never rescaled to fit an image. If tiles do not fit inside the opened slide, the image is wrong.

@@ -27,7 +27,8 @@ def compute_signatures(vis,
     "Cell_cycle_signature": ["MCM4", "MCM3", "MCM2", "MCM6", "POLA1", "LIG1", "MCM5", 
                 "PCNA", "CLSPN", "PCLAF", "CHAF1B", "SLFN11", "DUT", "FAM111A", 
                 "UHRF1", "TYMS", "HELLS", "DHFRP1", "SIVA1", "MAP7D2"], # 20
-    "YAP_signature": ["YAP1","TAZ", "TEAD4", "TEAD2", "TEAD3","TEAD1"], # 6
+    # TAZ (the YAP partner) is the gene WWTR1; the h5ad symbol "TAZ" is tafazzin, an unrelated gene
+    "YAP_signature": ["YAP1","WWTR1", "TEAD4", "TEAD2", "TEAD3","TEAD1"], # 6
 "WNT_signature": ["WNT2B","WNT5A", "WNT3A", "FZD2", "FZD3", "FZD4", "FZD8", 
                     "FZD9", "FZD10", "LRP5", "LRP6", "DVL1", "DVL3", "AXIN1", 
                     "AXIN2", "CSNK1A1", "CTNNB1"], # 17
