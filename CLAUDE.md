@@ -14,7 +14,7 @@ Each stage reads the previous stage's outputs from disk.
 | Phase 1 baseline | `scripts/model_train/phase1/train_phase1_ridge.py` | `src/hne/models/` | `results/phase1_ridge/` |
 | Phase 2 ABMIL | `scripts/model_train/phase2/train_phase2_abmil.py` | `src/hne/models/abmil.py`, `src/hne/models/torch_cv.py` | `results/phase2_abmil/` |
 | Registration audit | `scripts/audit/` | `src/hne/feature_extraction/registration_audit.py` | `results/registration_audit/` |
-| Additional signatures (branch `additional-signatures`) | `scripts/additional_signatures/` (5 scripts, run in the order in the note) | `src/hne/additional_signatures/` | `results/additional_signatures/` |
+| Additional signatures (branch `additional-signatures`) | `scripts/additional_signatures/` (run in the order in the note) | `src/hne/additional_signatures/` | `results/additional_signatures/` |
 
 - **Preprocessing**: tumor fraction from deconvolution, Bayesian tile purity, tumor-tile filter, per-spot ssGSEA scores, tile-level means, top-quartile binary calls. Every patient gets a QC verdict (`OK` / `REVIEW` / `EXCLUDE`).
 - **Feature extraction**: each tile is split into 112 µm sub-patches, embedded with Phikon-v2 (1024-d CLS token), and mean-pooled to one vector per tile. Runs in a fresh worker process per group of patients and resumes per tile.
