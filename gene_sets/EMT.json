@@ -1,0 +1,13 @@
+{
+ "name": "EMT",
+ "source": "Placeholder target of the main pipeline (hne.preprocessing.spot_signatures).",
+ "up": [
+  "VIM",
+  "SNAI2",
+  "ZEB2",
+  "FN1",
+  "MMP2",
+  "AGER"
+ ],
+ "down": null
+}

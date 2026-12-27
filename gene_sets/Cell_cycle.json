@@ -1,0 +1,27 @@
+{
+ "name": "Cell_cycle",
+ "source": "Placeholder target of the main pipeline (hne.preprocessing.spot_signatures).",
+ "up": [
+  "MCM4",
+  "MCM3",
+  "MCM2",
+  "MCM6",
+  "POLA1",
+  "LIG1",
+  "MCM5",
+  "PCNA",
+  "CLSPN",
+  "PCLAF",
+  "CHAF1B",
+  "SLFN11",
+  "DUT",
+  "FAM111A",
+  "UHRF1",
+  "TYMS",
+  "HELLS",
+  "DHFRP1",
+  "SIVA1",
+  "MAP7D2"
+ ],
+ "down": null
+}

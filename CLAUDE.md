@@ -15,6 +15,7 @@ Each stage reads the previous stage's outputs from disk.
 | Phase 2 ABMIL | `scripts/model_train/phase2/train_phase2_abmil.py` | `src/hne/models/abmil.py`, `src/hne/models/torch_cv.py` | `results/phase2_abmil/` |
 | Registration audit | `scripts/audit/` | `src/hne/feature_extraction/registration_audit.py` | `results/registration_audit/` |
 | Additional signatures (branch `additional-signatures`) | `scripts/additional_signatures/` (run in the order in the note) | `src/hne/additional_signatures/` | `results/additional_signatures/` |
+| Signature scoring (branch `additional-signatures`, exploratory) | `scripts/signature_scoring/` (`score_spots.py` server, `check_depth.py` local) | `src/hne/signature_scoring/`, gene lists in `gene_sets/*.json` | `results/signature_scoring/` |
 
 - **Preprocessing**: tumor fraction from deconvolution, Bayesian tile purity, tumor-tile filter, per-spot ssGSEA scores, tile-level means, top-quartile binary calls. Every patient gets a QC verdict (`OK` / `REVIEW` / `EXCLUDE`).
 - **Feature extraction**: each tile is split into 112 µm sub-patches, embedded with Phikon-v2 (1024-d CLS token), and mean-pooled to one vector per tile. Runs in a fresh worker process per group of patients and resumes per tile.
@@ -56,6 +57,7 @@ Each stage reads the previous stage's outputs from disk.
 - Physical scale comes from the H&E scan's own metadata (`slide_um_per_px`), nowhere else. Never derive pixel size from `spot_diameter_fullres`, and never use a Space Ranger scale factor to place tiles or patches.
 - A tile is `tile_id = "{row}-{col}"` in CSVs and feature filenames, but its PNG is named `tile_r{row}_c{col}.png`.
 - A signature that could not be scored is `NaN`, never `0.0`. The Phase 1 loader drops any tile with a `NaN` target.
+- Signature-scoring gene lists are candidates in `gene_sets/*.json`, not code. Never hardcode a gene list in `src/hne/signature_scoring/`.
 - Splits and CV folds are by `patient_id`. Never split by tile. Feature and target scaling statistics come from training folds only.
 - Statistics count patients, not tiles: CIs from a patient-level bootstrap, p-values from patient-level permutation. Never report a tile-level p-value.
 - Data that influenced a choice (epoch, hyperparameter, model) cannot report that choice's result. Do not edit a `CONFIG` and rerun to improve a reported number.
@@ -78,6 +80,7 @@ Each stage reads the previous stage's outputs from disk.
 - `review/01_feature_extraction_pipeline.md`
 - `review/04_phase1_ridge_baseline.md`
 - `review/04_phase2_abmil.md`
+- `review/05_signature_scoring_methods.md` (scoring methods, depth)
 - `review/06_registration_audit.md`
 - `review/07_additional_signatures.md`
 - `review/plan_decisions.md` (decisions and evaluation rules for all phases)

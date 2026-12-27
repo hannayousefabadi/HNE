@@ -1,0 +1,19 @@
+{
+ "name": "APM12",
+ "source": "Dijkstra et al., Cancer Cell 2025 (11 mouse genes, H2-K1/H2-D1 -> HLA-A/B/C). HLA-A/B/C are not on the probe panel.",
+ "up": [
+  "NLRC5",
+  "ERAP1",
+  "CALR",
+  "CANX",
+  "PDIA3",
+  "B2M",
+  "HLA-A",
+  "HLA-B",
+  "HLA-C",
+  "SPPL3",
+  "MOGS",
+  "GANAB"
+ ],
+ "down": null
+}

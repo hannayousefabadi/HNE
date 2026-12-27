@@ -1,0 +1,13 @@
+{
+ "name": "YAP",
+ "source": "Placeholder target of the main pipeline (hne.preprocessing.spot_signatures). TAZ is the gene WWTR1 (the h5ad symbol TAZ is tafazzin).",
+ "up": [
+  "YAP1",
+  "WWTR1",
+  "TEAD4",
+  "TEAD2",
+  "TEAD3",
+  "TEAD1"
+ ],
+ "down": null
+}

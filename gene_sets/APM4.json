@@ -1,0 +1,11 @@
+{
+ "name": "APM4",
+ "source": "Antigen processing, immunoproteasome and TAP.",
+ "up": [
+  "TAP1",
+  "TAP2",
+  "PSMB8",
+  "PSMB10"
+ ],
+ "down": null
+}

@@ -14,7 +14,7 @@ This repo has three kinds of documentation. Each has a different reader and a di
 | Reader | Claude, at the start of every session | A person opening the repo for the first time | The user, coming back to a pipeline after weeks away |
 | Question it answers | What must I know to work here without making a mistake? | What is this, and how do I install and run it? | How does this pipeline work, and why is it built this way? |
 | Depth | A map and a list of rules | Surface | Full |
-| Length | Short. Aim for under 60 lines | One or two screens | As long as the pipeline needs |
+| Length | Short. Aim for under 60 lines | One or two screens | The minimum the reader needs; tables and bullets over prose |
 
 ### `CLAUDE.md`
 
@@ -135,6 +135,7 @@ After a change, or when a decision is made:
    | `src/hne/models/mlp.py`, `scripts/model_train/phase1/train_phase1.py`, `plots/phase1/` | `review/02_early_phase1_modeling_pipeline.md` |
    | `src/hne/models/evaluation.py`, `src/hne/models/ridge_cv.py`, `src/hne/models/data.py`, `scripts/model_train/phase1/train_phase1_ridge.py` | `review/04_phase1_ridge_baseline.md` |
    | `src/hne/feature_extraction/registration_audit.py`, `scripts/audit/` | `review/06_registration_audit.md` |
+   | `src/hne/signature_scoring/`, `scripts/signature_scoring/`, `gene_sets/`, scoring methods, depth | `review/05_signature_scoring_methods.md` |
    | Plans and decisions not tied to one pipeline | `review/plan_decisions.md` |
 
 2. **Decide which documents are affected.**
@@ -163,6 +164,8 @@ After a change, or when a decision is made:
 - An idea that was discussed and rejected with nothing learned. If the rejection taught something, record it under alternatives.
 
 ## Writing style for all three
+
+- **Keep every document as brief as possible** (user rule): only what the reader needs, no padding, no repeated explanations.
 
 - State what is true now, in the present tense.
 - Be specific: real paths, real names, real values.

@@ -1,0 +1,24 @@
+{
+ "name": "WNT",
+ "source": "Placeholder target of the main pipeline (hne.preprocessing.spot_signatures).",
+ "up": [
+  "WNT2B",
+  "WNT5A",
+  "WNT3A",
+  "FZD2",
+  "FZD3",
+  "FZD4",
+  "FZD8",
+  "FZD9",
+  "FZD10",
+  "LRP5",
+  "LRP6",
+  "DVL1",
+  "DVL3",
+  "AXIN1",
+  "AXIN2",
+  "CSNK1A1",
+  "CTNNB1"
+ ],
+ "down": null
+}
