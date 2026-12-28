@@ -1,0 +1,322 @@
+{
+  "fingerprint": "5ef035d156e89db498421ed95760ba4f464dcc2a4c6cda3b2bdb76702cceaf8e",
+  "csv_sha256": "319b789ed4059dc071e3a8dbd0d399e0b53e28f78600050b965595ef30f3027b",
+  "coverage": {
+    "FMRP_bulk_up": "50/50",
+    "FMRP_bulk_down": "34/36",
+    "FMRP_all_up": "89/90",
+    "FMRP_all_down": "63/66",
+    "APM4_up": "4/4",
+    "APM12_up": "9/12",
+    "Cell_cycle_up": "19/20",
+    "YAP_up": "6/6",
+    "WNT_up": "17/17",
+    "EMT_up": "6/6"
+  },
+  "spot_correlations": [
+    {
+      "patient_id": "CH_L_284a",
+      "level": "spot",
+      "score": "FMRP_bulk_up_module",
+      "covariate": "genes_detected",
+      "n": 2940,
+      "rho": 0.18628599117678854
+    },
+    {
+      "patient_id": "CH_L_284a",
+      "level": "spot",
+      "score": "FMRP_bulk_up_module",
+      "covariate": "total_counts",
+      "n": 2940,
+      "rho": 0.18824477897135555
+    },
+    {
+      "patient_id": "CH_L_284a",
+      "level": "spot",
+      "score": "FMRP_bulk_up_module",
+      "covariate": "tumor_fraction",
+      "n": 2940,
+      "rho": 0.21188219875202186
+    },
+    {
+      "patient_id": "CH_L_284a",
+      "level": "spot",
+      "score": "FMRP_bulk_down_module",
+      "covariate": "genes_detected",
+      "n": 2940,
+      "rho": 0.07388025313170817
+    },
+    {
+      "patient_id": "CH_L_284a",
+      "level": "spot",
+      "score": "FMRP_bulk_down_module",
+      "covariate": "total_counts",
+      "n": 2940,
+      "rho": 0.07366991173586562
+    },
+    {
+      "patient_id": "CH_L_284a",
+      "level": "spot",
+      "score": "FMRP_bulk_down_module",
+      "covariate": "tumor_fraction",
+      "n": 2940,
+      "rho": 0.11471297317776029
+    },
+    {
+      "patient_id": "CH_L_284a",
+      "level": "spot",
+      "score": "FMRP_bulk_updown",
+      "covariate": "genes_detected",
+      "n": 2940,
+      "rho": 0.047515771755465425
+    },
+    {
+      "patient_id": "CH_L_284a",
+      "level": "spot",
+      "score": "FMRP_bulk_updown",
+      "covariate": "total_counts",
+      "n": 2940,
+      "rho": 0.0489641903358533
+    },
+    {
+      "patient_id": "CH_L_284a",
+      "level": "spot",
+      "score": "FMRP_bulk_updown",
+      "covariate": "tumor_fraction",
+      "n": 2940,
+      "rho": 0.0347051535689094
+    },
+    {
+      "patient_id": "CH_L_284a",
+      "level": "spot",
+      "score": "FMRP_all_up_module",
+      "covariate": "genes_detected",
+      "n": 2940,
+      "rho": 0.7004729205735851
+    },
+    {
+      "patient_id": "CH_L_284a",
+      "level": "spot",
+      "score": "FMRP_all_up_module",
+      "covariate": "total_counts",
+      "n": 2940,
+      "rho": 0.7003512817141457
+    },
+    {
+      "patient_id": "CH_L_284a",
+      "level": "spot",
+      "score": "FMRP_all_up_module",
+      "covariate": "tumor_fraction",
+      "n": 2940,
+      "rho": 0.1781812165217512
+    },
+    {
+      "patient_id": "CH_L_284a",
+      "level": "spot",
+      "score": "FMRP_all_down_module",
+      "covariate": "genes_detected",
+      "n": 2940,
+      "rho": 0.6694226447840563
+    },
+    {
+      "patient_id": "CH_L_284a",
+      "level": "spot",
+      "score": "FMRP_all_down_module",
+      "covariate": "total_counts",
+      "n": 2940,
+      "rho": 0.6697554782515507
+    },
+    {
+      "patient_id": "CH_L_284a",
+      "level": "spot",
+      "score": "FMRP_all_down_module",
+      "covariate": "tumor_fraction",
+      "n": 2940,
+      "rho": 0.1929122537483149
+    },
+    {
+      "patient_id": "CH_L_284a",
+      "level": "spot",
+      "score": "FMRP_all_updown",
+      "covariate": "genes_detected",
+      "n": 2940,
+      "rho": -0.00414451373142926
+    },
+    {
+      "patient_id": "CH_L_284a",
+      "level": "spot",
+      "score": "FMRP_all_updown",
+      "covariate": "total_counts",
+      "n": 2940,
+      "rho": -0.004191958151864848
+    },
+    {
+      "patient_id": "CH_L_284a",
+      "level": "spot",
+      "score": "FMRP_all_updown",
+      "covariate": "tumor_fraction",
+      "n": 2940,
+      "rho": -0.03284948497844522
+    },
+    {
+      "patient_id": "CH_L_284a",
+      "level": "spot",
+      "score": "APM4_up_module",
+      "covariate": "genes_detected",
+      "n": 2940,
+      "rho": -0.12572427694038876
+    },
+    {
+      "patient_id": "CH_L_284a",
+      "level": "spot",
+      "score": "APM4_up_module",
+      "covariate": "total_counts",
+      "n": 2940,
+      "rho": -0.1266333223317881
+    },
+    {
+      "patient_id": "CH_L_284a",
+      "level": "spot",
+      "score": "APM4_up_module",
+      "covariate": "tumor_fraction",
+      "n": 2940,
+      "rho": -0.1696142608930901
+    },
+    {
+      "patient_id": "CH_L_284a",
+      "level": "spot",
+      "score": "APM12_up_module",
+      "covariate": "genes_detected",
+      "n": 2940,
+      "rho": 0.1456142955102117
+    },
+    {
+      "patient_id": "CH_L_284a",
+      "level": "spot",
+      "score": "APM12_up_module",
+      "covariate": "total_counts",
+      "n": 2940,
+      "rho": 0.14899773304934916
+    },
+    {
+      "patient_id": "CH_L_284a",
+      "level": "spot",
+      "score": "APM12_up_module",
+      "covariate": "tumor_fraction",
+      "n": 2940,
+      "rho": 0.039612653874104044
+    },
+    {
+      "patient_id": "CH_L_284a",
+      "level": "spot",
+      "score": "Cell_cycle_up_module",
+      "covariate": "genes_detected",
+      "n": 2940,
+      "rho": -0.1518124821689811
+    },
+    {
+      "patient_id": "CH_L_284a",
+      "level": "spot",
+      "score": "Cell_cycle_up_module",
+      "covariate": "total_counts",
+      "n": 2940,
+      "rho": -0.15451843630878748
+    },
+    {
+      "patient_id": "CH_L_284a",
+      "level": "spot",
+      "score": "Cell_cycle_up_module",
+      "covariate": "tumor_fraction",
+      "n": 2940,
+      "rho": -0.14159841129128342
+    },
+    {
+      "patient_id": "CH_L_284a",
+      "level": "spot",
+      "score": "YAP_up_module",
+      "covariate": "genes_detected",
+      "n": 2940,
+      "rho": -0.3213954039738403
+    },
+    {
+      "patient_id": "CH_L_284a",
+      "level": "spot",
+      "score": "YAP_up_module",
+      "covariate": "total_counts",
+      "n": 2940,
+      "rho": -0.3217832854570705
+    },
+    {
+      "patient_id": "CH_L_284a",
+      "level": "spot",
+      "score": "YAP_up_module",
+      "covariate": "tumor_fraction",
+      "n": 2940,
+      "rho": -0.17798788375312632
+    },
+    {
+      "patient_id": "CH_L_284a",
+      "level": "spot",
+      "score": "WNT_up_module",
+      "covariate": "genes_detected",
+      "n": 2940,
+      "rho": 0.038072230802778995
+    },
+    {
+      "patient_id": "CH_L_284a",
+      "level": "spot",
+      "score": "WNT_up_module",
+      "covariate": "total_counts",
+      "n": 2940,
+      "rho": 0.03849848337651265
+    },
+    {
+      "patient_id": "CH_L_284a",
+      "level": "spot",
+      "score": "WNT_up_module",
+      "covariate": "tumor_fraction",
+      "n": 2940,
+      "rho": 0.0820253307168138
+    },
+    {
+      "patient_id": "CH_L_284a",
+      "level": "spot",
+      "score": "EMT_up_module",
+      "covariate": "genes_detected",
+      "n": 2940,
+      "rho": -0.024480051015766634
+    },
+    {
+      "patient_id": "CH_L_284a",
+      "level": "spot",
+      "score": "EMT_up_module",
+      "covariate": "total_counts",
+      "n": 2940,
+      "rho": -0.026811739065474415
+    },
+    {
+      "patient_id": "CH_L_284a",
+      "level": "spot",
+      "score": "EMT_up_module",
+      "covariate": "tumor_fraction",
+      "n": 2940,
+      "rho": -0.5125280700885994
+    },
+    {
+      "patient_id": "CH_L_284a",
+      "level": "spot",
+      "score": "tumor_fraction",
+      "covariate": "genes_detected",
+      "n": 2940,
+      "rho": 0.3797712649359469
+    },
+    {
+      "patient_id": "CH_L_284a",
+      "level": "spot",
+      "score": "tumor_fraction",
+      "covariate": "total_counts",
+      "n": 2940,
+      "rho": 0.38071649667605556
+    }
+  ]
+}
